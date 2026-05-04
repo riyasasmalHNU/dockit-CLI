@@ -1,0 +1,50 @@
+# dockit.config.yml
+# Configuration file for the dockit documentation site
+# See docs/reference/configuration.md for full option reference
+
+site:
+  title: "dockit"
+  base_url: "/"
+  theme: "default"
+
+build:
+  source: "./docs"
+  output: "./dist"
+  exclude:
+    - "drafts/**"
+
+accessibility:
+  level: "AA"           # WCAG 2.2 conformance level
+  fail_on: "error"      # block builds that contain accessibility errors
+  high_contrast: false  # set to true to also generate a high-contrast theme
+
+nav:
+  auto_generate: false  # navigation is defined manually below
+  sidebar:
+    - section: "Getting started"
+      items:
+        - title: "Overview"
+          path: "../README.md"
+        - title: "Installation"
+          path: "getting-started/installation.md"
+        - title: "Quick start"
+          path: "getting-started/quickstart.md"
+
+    - section: "Reference"
+      items:
+        - title: "Commands"
+          path: "reference/commands.md"
+        - title: "Configuration"
+          path: "reference/configuration.md"
+
+    - section: "Accessibility"
+      items:
+        - title: "Accessibility standards"
+          path: "accessibility/standards.md"
+        - title: "WCAG compliance"
+          path: "accessibility/wcag-compliance.md"
+
+    - section: "Contributing"
+      items:
+        - title: "Contribution guide"
+          path: "contributing/contributing.md"
